@@ -10,7 +10,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-</head>
+<style>
+  .replacement-content { font-size: 1rem; line-height: 1.7; }
+  .replacement-content h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.2; margin: 3rem 0 1rem; }
+  .replacement-content h2:first-child { margin-top: 0; }
+  .replacement-content h3 { font-size: 1.15rem; line-height: 1.3; margin: 1.5rem 0 0.4rem; }
+  .replacement-content p { margin: 0 0 1rem; }
+  .replacement-content ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin: 1.5rem 0; padding: 0; list-style: none; }
+  .replacement-content li { padding: 1.25rem; background: #151d28; border: 1px solid rgba(255, 255, 255, 0.14); border-top: 3px solid #f18a22; border-radius: 4px; }
+  .replacement-content li > strong:first-child { display: block; margin-bottom: 0.35rem; color: #fff; }
+  
+</style></head>
 <body>
   <div class="hero-wrapper" id="home">
     <div class="hero-bg"></div>
@@ -47,7 +57,7 @@
     </div>
   </div>
 
-  <section style="padding:60px 20px;max-width:900px;margin:0 auto;">
+  <section class="replacement-content" style="padding:60px 20px;max-width:900px;margin:0 auto;">
     <h2>When Is It Time to Replace Your Roof?</h2>
     <p>Your roof is the first line of defense against St. Louis's harsh weather — from scorching summer heat to ice storms in winter. But even the best roof won't last forever. Knowing when it's time for a full roof replacement can save you thousands in interior water damage, mold remediation, and emergency repairs.</p>
     <p>Here are the most common signs that your roof needs to be replaced:</p>
